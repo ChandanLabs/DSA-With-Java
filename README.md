@@ -52,6 +52,7 @@ I am building this repo to strengthen problem-solving skills and track my daily 
 | [0414-third-maximum-number](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0455-assign-cookies) |
+| [0474-ones-and-zeroes](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0474-ones-and-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0605-can-place-flowers) |
@@ -126,6 +127,7 @@ I am building this repo to strengthen problem-solving skills and track my daily 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0392-is-subsequence) |
+| [0474-ones-and-zeroes](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0474-ones-and-zeroes) |
 | [0509-fibonacci-number](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
@@ -241,6 +243,7 @@ I am building this repo to strengthen problem-solving skills and track my daily 
 | [0392-is-subsequence](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0412-fizz-buzz) |
 | [0459-repeated-substring-pattern](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0459-repeated-substring-pattern) |
+| [0474-ones-and-zeroes](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0474-ones-and-zeroes) |
 | [0556-next-greater-element-iii](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0556-next-greater-element-iii) |
 | [0809-expressive-words](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0809-expressive-words) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/ChandanLabs/DSA-With-Java/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -453,4 +456,12 @@ I am building this repo to strengthen problem-solving skills and track my daily 
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ChandanLabs/DSA-With-Java/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0474-ones-and-zeroes) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/ChandanLabs/DSA-With-Java/tree/master/0474-ones-and-zeroes) |
 <!---LeetCode Topics End-->
